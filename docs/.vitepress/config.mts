@@ -41,6 +41,7 @@ function getConfiguration(lang) {
 			sidebar: {
 				[`/${lang}/`]: [
 					{ text: t('clan_war'), link: `/${lang}/clan-war/index` },
+					{ text: t('cooperative'), link: `/${lang}/cooperative/index` },
 					{ text: t('about_us'), link: `/${lang}/about` }
 				]
 			},
@@ -52,5 +53,5 @@ function getConfiguration(lang) {
 }
 
 function getTranslator(locale: string) {
-	return (key) => vocabulary[key][locale] || key;
+	return (key) => vocabulary[key]?.[locale] || key;
 }
